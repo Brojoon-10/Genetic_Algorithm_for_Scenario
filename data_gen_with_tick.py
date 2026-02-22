@@ -400,7 +400,7 @@ class CarlaEnv:
 class ScenarioRunner:
     def __init__(self):
         self.env = CarlaEnv(runner=self) 
-        self.max_sim_time = 12.0
+        self.max_sim_time = 14.0
         self.visual_delay = 0.0
         self.log_data = []
         self.criteria = {}  # Will hold the criteria instances for the current scenario
@@ -413,7 +413,7 @@ class ScenarioRunner:
         # self.log_folder = f'racing-scenarios/tick_log_{timestamp}/'
 
         # self.log_folder = f'racing-scenarios/random_train_data_tick_log_{timestamp}/'
-        self.log_folder = f'racing-scenarios/real_random_adv_data_tick_log_{timestamp}/'
+        self.log_folder = f'racing-scenarios/training_dataset_{timestamp}/'
         # self.log_folder = f'racing-scenarios/adv_input_data_tick_log_{timestamp}/'
 
 
@@ -692,8 +692,8 @@ class ScenarioRunner:
         
         # pkl_path = '/home/hj/Carla_HB/script/GA_List/boston_random_for_train.pkl'
         # pkl_path = '/home/hj/Carla_HB/script/GA_List/boston_random_for_adv.pkl'
-        pkl_path = '/home/hj/Carla_HB/script/GA_List/boston_random_for_adv_real_random.pkl'
-
+        # pkl_path = '/home/hj/Carla_HB/script/GA_List/boston_random_for_adv_real_random.pkl'
+        pkl_path = '/home/hj/Carla_HB/script/GA_List/boston_various_4000.pkl'
 
         with open(pkl_path, 'rb') as f:
             self.combined_data = pickle.load(f)
